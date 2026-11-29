@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Моя видеостудия",
+    "slug": "moya-videostudiya",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.hizir8361.moyavideostudiya",
+      "versionCode": 1
+    }
+  }
+}
